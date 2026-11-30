@@ -7,6 +7,7 @@ Este proyecto consiste en desarrollar un programa en Python que permite almacena
 El programa identifica y cuenta las películas que cumplen dos criterios establecidos por el usuario: una calificación mínima y un año de lanzamiento determinado.
 
 Características
+
 Registro de siete películas.
 
 Almacenamiento de título, año, calificación y género.
@@ -20,6 +21,7 @@ Conteo de películas que cumplen los criterios establecidos.
 Visualización de los resultados en pantalla.
 
 Archivo del proyecto
+
 Problema4_Videoteca.py
 
 Curso
